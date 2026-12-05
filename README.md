@@ -1,6 +1,6 @@
 # Design Engineering: All What You Need 🎨⚡
 
-An open-source, interactive directory of **601 curated Design Engineering resources** across **24 categories** — from UI kits, shaders, 3D & motion libraries, and typography to AI coding agents, design systems, and publications.
+An open-source, interactive directory of **602 curated Design Engineering resources** across **24 categories** — from UI kits, shaders, 3D & motion libraries, and typography to AI coding agents, design systems, and publications.
 
 🌐 **Live Site:** [https://atwalabs.github.io/design-engineering-all-what-you-need/](https://atwalabs.github.io/design-engineering-all-what-you-need/)
 
@@ -18,7 +18,7 @@ An open-source, interactive directory of **601 curated Design Engineering resour
 
 ---
 
-## 📂 Categories Included (601 Resources)
+## 📂 Categories Included (602 Resources)
 
 | Category | Count |
 | :--- | ---: |
@@ -36,7 +36,7 @@ An open-source, interactive directory of **601 curated Design Engineering resour
 | **Audio + Haptics** | 3 |
 | **Video + Capture** | 12 |
 | **Mockups + Presentation** | 29 |
-| **AI Design + Coding Agents** | 44 |
+| **AI Design + Coding Agents** | 45 |
 | **Development Tools** | 19 |
 | **Creative + Developer Utilities** | 32 |
 | **Desktop + Productivity** | 11 |
